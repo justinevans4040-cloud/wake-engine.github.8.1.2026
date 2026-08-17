@@ -39,3 +39,6 @@ Please follow the contribution guidelines outlined in `CONTRIBUTING.md` (to be a
 - **Health Check:** `npm run smoke` passed all 26 Tier Zero internal diagnostic tests with 0 failures, ensuring the local-first architectural layer and write-ahead logging (WAL) remain highly durable.
 - **Updates Applied:** All underlying software packages and internal dependencies (React, Vite, Express, Electron, etc.) have been upgraded to their latest versions to guarantee modern, secure, and current runtimes.
 - **Executable:** The local desktop program (`WAKE Engine V6.exe`) has been recompiled and tested for ease-of-use and stability.
+
+## Repository Operations Template
+This repository follows the standard operating files: STATUS.md, ROADMAP.md, CHANGELOG.md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md, and REPO_TEMPLATE.md.
